@@ -24,6 +24,8 @@ jobs:
           tar -xzf /tmp/site.tar.gz --strip-components=1 -C site
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
